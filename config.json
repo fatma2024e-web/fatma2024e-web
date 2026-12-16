@@ -42,6 +42,34 @@
    "#f7df1e"
   ],
   [
+   "Vue.js",
+   "#4fc08d"
+  ],
+  [
+   "Bootstrap",
+   "#7952b3"
+  ],
+  [
+   "Tailwind",
+   "#06b6d4"
+  ],
+  [
+   "PHP",
+   "#777bb4"
+  ],
+  [
+   "Laravel",
+   "#ff2d20"
+  ],
+  [
+   "C#",
+   "#9b4f96"
+  ],
+  [
+   ".NET",
+   "#7b5cff"
+  ],
+  [
    "Python",
    "#3776ab"
   ],
@@ -54,12 +82,52 @@
    "#8a6fd1"
   ],
   [
+   "Streamlit",
+   "#ff4b4b"
+  ],
+  [
    "Three.js",
    "#999999"
   ],
   [
-   "Streamlit",
-   "#ff4b4b"
+   "SQLite",
+   "#44a8e0"
+  ],
+  [
+   "Ollama",
+   "#999999"
+  ],
+  [
+   "Qwen",
+   "#8a7cff"
+  ],
+  [
+   "Docker",
+   "#2496ed"
+  ],
+  [
+   "PostgreSQL",
+   "#5b8fd6"
+  ],
+  [
+   "EF Core",
+   "#7b5cff"
+  ],
+  [
+   "RAG",
+   "#ff2d2d"
+  ],
+  [
+   "FastAPI",
+   "#009688"
+  ],
+  [
+   "PyTorch",
+   "#ee4c2c"
+  ],
+  [
+   "Hugging Face",
+   "#ffd21e"
   ],
   [
    "Git",
@@ -78,7 +146,7 @@
     "AI-powered healthcare",
     "coordination platform."
    ],
-   "tags": "C#"
+   "tags": "ASP.NET Core  C#  Python  Ollama"
   },
   {
    "file": "p2",
@@ -87,7 +155,7 @@
     "Local-first scanner with a",
     "Streamlit dashboard."
    ],
-   "tags": "Python  Streamlit"
+   "tags": "Python  FastAPI  Ollama  LoRA"
   },
   {
    "file": "p3",
