@@ -1,0 +1,102 @@
+{
+ "name": "FATMA",
+ "tagline": "Full stack developer, exploring AI and web security",
+ "location": "Egypt",
+ "about": [
+  [
+   "HEAD -> main",
+   "building web projects with a full stack mindset"
+  ],
+  [
+   "",
+   "studying AI: search algorithms, Python, NumPy, Pandas"
+  ],
+  [
+   "",
+   "built RoomCraft, a room designer with Python and Pygame"
+  ],
+  [
+   "",
+   "working on AfiaNexa, a healthcare coordination platform"
+  ],
+  [
+   "",
+   "learning web penetration testing"
+  ],
+  [
+   "init",
+   "Eng. Fatma starts coding"
+  ]
+ ],
+ "stack": [
+  [
+   "HTML5",
+   "#e34f26"
+  ],
+  [
+   "CSS3",
+   "#1572b6"
+  ],
+  [
+   "JavaScript",
+   "#f7df1e"
+  ],
+  [
+   "Python",
+   "#3776ab"
+  ],
+  [
+   "NumPy",
+   "#4dabcf"
+  ],
+  [
+   "Pandas",
+   "#8a6fd1"
+  ],
+  [
+   "Three.js",
+   "#999999"
+  ],
+  [
+   "Streamlit",
+   "#ff4b4b"
+  ],
+  [
+   "Git",
+   "#f05032"
+  ],
+  [
+   "GitHub",
+   "#999999"
+  ]
+ ],
+ "projects": [
+  {
+   "file": "p1",
+   "repo": "AfiaNexa",
+   "desc": [
+    "AI-powered healthcare",
+    "coordination platform."
+   ],
+   "tags": "C#"
+  },
+  {
+   "file": "p2",
+   "repo": "Prompt-Injection-Scanner",
+   "desc": [
+    "Local-first scanner with a",
+    "Streamlit dashboard."
+   ],
+   "tags": "Python  Streamlit"
+  },
+  {
+   "file": "p3",
+   "repo": "RoomCraft",
+   "desc": [
+    "2D room designer,",
+    "Computer Graphics project."
+   ],
+   "tags": "Python  Pygame"
+  }
+ ]
+}
